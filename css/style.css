@@ -1,0 +1,303 @@
+:root{
+    --primary-color-- :#f1f3f8;
+}
+body {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.home{
+    display: flex;
+}
+/* start navbar */
+.nav-link{
+    display:flex ;
+    justify-content: Start;
+    align-items: start;
+}
+.nav-item a{
+color: black;
+}
+.div-following:hover,
+.div-followers:hover {
+    color: rgb(152, 152, 216);
+    cursor: pointer;
+}
+.img-following,
+.img-followers {
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+.img-following:hover,
+.img-followers:hover {
+        transition: all 5s ease;
+    }
+.following ,
+.followers{
+    color: rgb(79, 79, 175);
+    font-weight: 600;
+    margin-bottom: 20px; 
+}
+
+/* end navbar */
+/* start main */
+
+header{
+    background-color: #ffffff;
+}
+
+.main-content header form {
+    width: 50%;
+}
+.main-content form input{
+        border-radius: 20px;
+        background-color: var(--primary-color--);
+}
+.dropdown { 
+    display: flex;
+    justify-content: end;
+    width: 50%;
+    align-items: center;
+    z-index: none !important;
+
+}
+.dropdown-menu{
+    display: none;
+    background-color: rgb(255, 255, 255 );
+    padding: 0;
+    width: 10px !important;
+    position: relative;
+    bottom: 25px;
+
+}
+.dropdown-menu label select{
+
+    width: 100% ;            
+    transition: all 5s ease;
+    padding: 5px;
+    border-radius: 5px;
+
+}
+.dropdown-menu label{
+    width: 100%;
+    border-radius: 3px;
+}
+main .dropdown button{
+    border: none;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    background-color: var(--primary-color--) !important;
+    color: black !important;
+    transition: all 0.5s ease;
+    
+}
+.OFFLINE{
+    background: url('../imgs/WhatsApp\ Image\ 2025-11-11\ at\ 23.08.59_9296f3b9.jpg') no-repeat  right;
+    background-size: cover;
+    color: #fff;
+}
+.Mycard{
+    background: linear-gradient(to bottom right , #00ff22, #2f00ff) !important;
+}
+.Mycard:hover{
+    background: linear-gradient(to bottom right , #00ff22b9, #2f00ffde) !important;
+}
+.Rex{
+        background: linear-gradient(to bottom right, #1f0fff, gold 70%) !important;
+}
+.Rex:hover{
+        background: linear-gradient(to bottom right, #1f0fffa1, rgba(255, 217, 0, 0.527) 70%) !important;
+}
+.Suspend{
+        background: linear-gradient(to bottom , #ffffff 30%, #00ff337c) !important;
+}
+.dropdown-menu label select option {
+    width: 100%;
+    background-color: var(--primary-color--);
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+label:hover .dropdown-menu {
+    display: block;
+}
+
+
+main .dropdown button:hover{
+font-size: large;
+background-color: white !important;
+}
+/*  end main  */
+/* start container */
+.container{
+    background-color: var(--primary-color--);
+}
+
+.container .card {
+    border-radius: 10px;
+}
+.container .card .card-body button {
+    background-color: black;
+    border-radius: 30px;
+    padding: 10px 15px 0;
+}
+.container .card .card-body button:hover{
+    background-color: var(--primary-color--);
+    color: black;
+}
+.container .card .card-body button i{
+margin-left: 5px;
+padding-top: 5px;
+text-align: center;
+}
+/* end container */
+/* start article1 */
+article .card-header{
+background-color: var(--primary-color--);
+color: blue;
+border: 0;
+}
+article .border-success{
+    cursor: pointer;
+}
+article .border-success:hover{
+    background-color: antiquewhite;
+}
+article .hr{
+    width: 90%;
+    margin: 0 5%;
+}
+article .number{
+    font-weight: 400;
+    color: #8b8383;
+    padding: 12px;
+    text-align: start;
+    
+}
+/* end article1 */
+/* start aside */
+aside{
+    background-color: #dfe2df;
+    padding: 2px;
+}
+aside .card {
+    margin-top: 3px;
+    border-radius: 20px;
+    height:  90vh;
+}
+.loader {
+    position: relative;
+    width: min(20vw, 120px);
+    aspect-ratio: 1/1;
+}
+
+.loader img {
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+
+.loader svg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+    z-index: 2;
+}
+#number {
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    padding: 0.2vh 0.8vh;
+    position: absolute;
+    bottom: 0;
+    left: 100;
+    z-index: 3;
+}
+
+.circle-bg {
+    fill: none;
+    stroke: #ddd;
+    stroke-width: 8;
+}
+
+.circle-progress {
+    fill: none;
+    stroke: #007bff;
+    stroke-width: 8;
+    stroke-linecap: round;
+    stroke-dasharray: 440;
+    stroke-dashoffset: 440;
+    animation: progressAnim 3s ease forwards;
+}
+
+@keyframes progressAnim {
+    from {
+        stroke-dashoffset: 440;
+    }
+
+    to {
+        stroke-dashoffset: calc(440 - (440 * 85) / 100);
+    }
+}
+
+
+@media (max-width: 990px) {
+    .home nav{
+        display: block;
+    }
+
+    nav{
+        width: 100%;
+        height: 10vh;
+        z-index: 9;
+    }
+    .loader {
+        width: 45vw;
+    }
+
+    header form{
+        text-align: start;
+        width: 70% !important;
+    }
+    .navbar-collapse{
+        background-color: white;
+        width: 30%;
+    }   
+
+
+    
+}
+@media (max-width: 770px){
+    aside{
+        display: block;
+    }
+    .admin{
+        display: flex !important;
+        justify-content: space-between !important;
+    }
+    .admin-4 {
+        display: flex !important;
+        justify-content: space-between;
+    }
+    .div-following h5,
+    .div-followers h5 {
+        display: none !important;
+    }
+
+    .img-following,
+    .img-followers {
+flex-shrink: 1;
+width: 50% !important;
+}
+    
+
+} 
+/* end aside */               
